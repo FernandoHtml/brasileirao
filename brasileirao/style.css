@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #efefef;
+  color: #111;
+}
+header {
+  background: #004C99;
+  color: #fff;
+  padding: 16px;
+  text-align: center;
+}
+header .source { font-size: 13px; opacity: .95; margin-top: 6px; }
+main { max-width: 1100px; margin: 18px auto; padding: 16px; }
+h2 { color: #004C99; margin-top: 10px; font-size: 26px; }
+table {
+  width: 100%;
+  border-radius: 8px;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  margin-bottom: 12px;
+}
+th, td {
+  padding: 8px;
+  text-align: center;
+  font-size: 13px;
+  border-bottom: 1px solid #eee;
+}
+th { background: #e9f6ff; font-weight: 600; }
+#analises, #resultadoSimulacao {
+  margin-top: 12px; padding: 12px; background: #fff; border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04); line-height: 1.6;
+}
+#form-partidas {
+  margin-top: 12px; padding: 12px; background: #fff; border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+#form-partidas label { display: block; margin-bottom: 6px; font-weight: 600; }
+.partida-input {
+  border: 1px solid #ddd; padding: 8px; margin-bottom: 8px; border-radius: 6px;
+  background: #f7fbff;
+}
+.partida-input h4 { margin: 0 0 6px 0; color: #004C99; font-size: 14px; }
+.partida-input input { width: 84px; margin-right: 8px; margin-bottom: 6px; }
+.controls { margin-top: 8px; }
+.controls button { margin-right: 8px; padding: 8px 12px; background: #004C99; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+.controls button:hover { background: #003366; }
+.zone-winner { background: #e6ffee; padding: 6px; border-radius: 4px; margin-bottom: 8px; }

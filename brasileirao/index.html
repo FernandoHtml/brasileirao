@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brasileirão Série A 2025 — Simulador</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Brasileirão Série A 2025 — Simulador (Previsão Final)</h1>
+    <p class="source">Base inicial: tabela atual fornecida por você. Insira as últimas 10 partidas para melhorar precisão.</p>
+  </header>
+
+  <main>
+    <section>
+      <center><h2>Tabela Atual (Base)</h2></center>
+      <table id="tabela">
+        <thead>
+          <tr class="pontos">
+            <th>Pos</th><th>Time</th><th>Pts</th><th>J</th><th>V</th><th>E</th><th>D</th>
+            <th>GP</th><th>GC</th><th>SG</th><th>Aproveito</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-body"></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Análises / Previsões Rápidas</h2>
+      <div id="analises"></div>
+    </section>
+
+    <section>
+      <h2>Inserir Últimas 10 Partidas (por Time)</h2>
+      <div id="form-partidas">
+        <label for="timeSelecionado">Selecione o Time:</label>
+        <select id="timeSelecionado"><option value="">--Escolha um time--</option></select>
+
+        <div id="partidasInputs"></div>
+        <div class="controls">
+          <button id="salvarPartidas">Salvar Partidas</button>
+          <button id="simularCampeonato">Simular Campeonato (usar forças atuais)</button>
+          <button id="resetSimulacao">Resetar Simulação (voltar a base)</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tabela Final Prevista</h2>
+      <div id="resultadoSimulacao"></div>
+      <table id="tabela-final" style="margin-top:10px;">
+        <thead>
+          <tr>
+            <th>Pos</th><th>Time</th><th>Pts</th><th>J</th><th>V</th><th>E</th><th>D</th><th>GP</th><th>GC</th><th>SG</th><th>Aproveito</th>
+          </tr>
+        </thead>
+        <tbody id="tabela-final-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
